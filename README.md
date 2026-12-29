@@ -1,5 +1,3 @@
-pip install numpy scipy soundfile librosa matplotlib pillow
-
 # MiniAudioFM
 
 MiniAudioFM is a self-contained Windows 11 Tkinter desktop app for training a tiny audio generation model **from scratch** with Rectified Flow Matching on log-mel spectrograms, then generating `.wav` audio through Griffin-Lim. There is no web UI, no pretrained model, and no pretrained vocoder.

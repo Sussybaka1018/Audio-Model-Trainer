@@ -88,6 +88,11 @@ Created automatically while you use the app:
 - `dummy_synth_dataset/` - synthetic audio from **Generate Dummy Synth Dataset**
 - `<temp>/MiniAudioFM/` - temporary dataset preview WAVs
 
+## Audio Examples
+
+* [Listen to Original (OG)](examples/og.wav)
+* [Listen to Trained Output](examples/trained.wav)
+
 ### Checkpoint contents
 
 Each `.pt` checkpoint is a plain PyTorch dictionary saved with CPU tensors and written atomically. It contains:

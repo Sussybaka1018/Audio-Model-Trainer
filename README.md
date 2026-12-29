@@ -90,8 +90,8 @@ Created automatically while you use the app:
 
 ## Audio Examples
 
-* [Listen to Original (OG)](Examples/OG.mp3)
-* [Listen to Trained Output](Examples/Trained.wav)
+- **Original (OG):** https://github.com/user-attachments/assets/02ed71ad-1294-43ac-8f11-d5a57f4565a5 ([OG.mp3](Examples/OG.mp3) · ![OG.png](Examples/OG.png))
+- **Trained:** https://github.com/user-attachments/assets/feca7f5d-c950-4e99-a7a4-85297eac450c ([Trained.wav](Examples/Trained.wav) · ![Trained.png](Examples/Trained.png))
 
 ### Checkpoint contents
 

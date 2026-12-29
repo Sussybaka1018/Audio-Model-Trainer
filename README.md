@@ -90,7 +90,7 @@ Created automatically while you use the app:
 
 ## Audio Examples
 
-* [Listen to Original (OG)](Examples/OG.wav)
+* [Listen to Original (OG)](Examples/OG.mp3)
 * [Listen to Trained Output](Examples/Trained.wav)
 
 ### Checkpoint contents
